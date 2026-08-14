@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ECHO-7 | Transmission Log</title>
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Sora:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <div class="starfield" id="starfield" aria-hidden="true"></div>
+
+    <div class="chat-app">
+
+        <header class="chat-header">
+            <div class="contact">
+                <div class="avatar-ring">
+                    <div class="avatar">EX</div>
+                </div>
+
+                <div class="contact-info">
+                    <h1 class="contact-name">EX</h1>
+                    <p class="contact-role">Deep-Space | Kepler Array</p>
+                </div>
+            </div>
+
+            <div class="signal-status" id="signalStatus" role="status" aria-live="polite">
+                <span class="signal-dot" id="signalDot"></span>
+                <span class="signal-text" id="signalText">CONNECTING...</span>
+            </div>
+        </header>
+
+        <main class="chat-log" id="chatLog" aria-live="polite">
+            <div class="log-marker"><span>Deep Space</span></div>
+        </main>
+
+        <div class="typing-indicator" id="typingIndicator" hidden>
+            <div class="avatar avatar-sm">E7</div>
+            <div class="typing-dots"><span></span><span></span><span></span></div>
+        </div>
+
+        <footer class="chat-input-bar">
+            <input type="text"
+                    id="messageInput"
+                    placeholder="Kirim transmisi.."
+                    autocomplete="off"
+                    maxlength="200"
+                    disabled
+                    />
+            <button id="sendBtn" class="send-btn" aria-label="Kirim pesan" disabled>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="m3 12L21 3L14 21L11 13L3 12Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"></path>
+                </svg>
+            </button>
+        </footer>
+
+    </div>
+
+
+
+<script src="script.js"></script>
+  </body>
+</html>
